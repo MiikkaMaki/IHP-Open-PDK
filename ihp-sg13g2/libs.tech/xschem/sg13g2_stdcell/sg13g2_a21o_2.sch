@@ -67,14 +67,14 @@ C {devices/opin.sym} 310 -40 0 0 {name=p1 lab=X}
 C {devices/ipin.sym} -340 30 0 0 {name=p2 lab=A1}
 C {devices/ipin.sym} -350 190 0 0 {name=p3 lab=A2}
 C {devices/ipin.sym} -350 130 0 0 {name=p4 lab=B1}
-C {sg13g2_pr/sg13_lv_nmos.sym} -200 30 0 0 {name=M1 w=740.00n l=130.00n ng=1 m=1 model=sg13g2_pr/sg13_lv_nmos}
-C {sg13g2_pr/sg13_lv_nmos.sym} -200 190 0 0 {name=M2 w=740.00n l=130.00n ng=1 m=1 model=sg13g2_pr/sg13_lv_nmos}
-C {sg13g2_pr/sg13_lv_nmos.sym} -40 130 0 0 {name=M3 w=740.00n l=130.00n ng=1 m=1 model=sg13g2_pr/sg13_lv_nmos}
-C {sg13g2_pr/sg13_lv_nmos.sym} 230 160 0 0 {name=M4 w=1.48u l=130.00n ng=2 m=1 model=sg13g2_pr/sg13_lv_nmos}
-C {sg13g2_pr/sg13_lv_pmos.sym} -200 -260 0 0 {name=M5 w=1.000u l=130.00n ng=1 m=1 model=sg13g2_pr/sg13_lv_pmos}
-C {sg13g2_pr/sg13_lv_pmos.sym} -40 -330 0 0 {name=M6 w=1.000u l=130.00n ng=1 m=1 model=sg13g2_pr/sg13_lv_pmos}
-C {sg13g2_pr/sg13_lv_pmos.sym} -40 -160 0 0 {name=M7 w=1.000u l=130.00n ng=1 m=1 model=sg13g2_pr/sg13_lv_pmos}
-C {sg13g2_pr/sg13_lv_pmos.sym} 230 -290 0 0 {name=M8 w=2.24u l=130.00n ng=2 m=1 model=sg13g2_pr/sg13_lv_pmos}
+C {sg13g2_pr/sg13_lv_nmos.sym} -200 30 0 0 {name=M1 w=740.00n l=130.00n ng=1 m=1 model=sg13_lv_nmos}
+C {sg13g2_pr/sg13_lv_nmos.sym} -200 190 0 0 {name=M2 w=740.00n l=130.00n ng=1 m=1 model=sg13_lv_nmos}
+C {sg13g2_pr/sg13_lv_nmos.sym} -40 130 0 0 {name=M3 w=740.00n l=130.00n ng=1 m=1 model=sg13_lv_nmos}
+C {sg13g2_pr/sg13_lv_nmos.sym} 230 160 0 0 {name=M4 w=1.48u l=130.00n ng=2 m=1 model=sg13_lv_nmos}
+C {sg13g2_pr/sg13_lv_pmos.sym} -200 -260 0 0 {name=M5 w=1.000u l=130.00n ng=1 m=1 model=sg13_lv_pmos}
+C {sg13g2_pr/sg13_lv_pmos.sym} -40 -330 0 0 {name=M6 w=1.000u l=130.00n ng=1 m=1 model=sg13_lv_pmos}
+C {sg13g2_pr/sg13_lv_pmos.sym} -40 -160 0 0 {name=M7 w=1.000u l=130.00n ng=1 m=1 model=sg13_lv_pmos}
+C {sg13g2_pr/sg13_lv_pmos.sym} 230 -290 0 0 {name=M8 w=2.24u l=130.00n ng=2 m=1 model=sg13_lv_pmos}
 C {devices/title-3.sym} -1310 820 0 0 {name=l1 author="IHP PDK AUTHORS"}
 C {lab_pin.sym} -440 280 0 0 {name=p5 sig_type=std_logic lab=VSS}
 C {lab_pin.sym} -430 -400 0 0 {name=p6 sig_type=std_logic lab=VDD}

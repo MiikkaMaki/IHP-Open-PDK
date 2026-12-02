@@ -82,12 +82,12 @@ C {devices/ipin.sym} 70 -1220 0 0 {name=p3 lab=B}
 C {devices/ipin.sym} 200 -1320 0 0 {name=p4 lab=A}
 C {devices/lab_pin.sym} -150 -1550 0 0 {name=p5 sig_type=std_logic lab=VDD}
 C {devices/lab_pin.sym} -136 -1040 0 0 {name=p6 sig_type=std_logic lab=VSS}
-C {sg13g2_pr/sg13_lv_nmos.sym} 260 -1320 0 0 {name=M1 w=640.00n l=130.00n ng=1 m=1 model=sg13g2_pr/sg13_lv_nmos}
-C {sg13g2_pr/sg13_lv_nmos.sym} 260 -1220 0 0 {name=M2 w=640.00n l=130.00n ng=1 m=1 model=sg13g2_pr/sg13_lv_nmos}
-C {sg13g2_pr/sg13_lv_nmos.sym} 260 -1120 0 0 {name=M3 w=640.00n l=130.00n ng=1 m=1 model=sg13g2_pr/sg13_lv_nmos}
-C {sg13g2_pr/sg13_lv_nmos.sym} 420 -1120 0 0 {name=M4 w=1.48u l=130.00n ng=2 m=1 model=sg13g2_pr/sg13_lv_nmos}
-C {sg13g2_pr/sg13_lv_pmos.sym} -30 -1470 0 0 {name=M5 w=840.00n l=130.00n ng=1 m=1 model=sg13g2_pr/sg13_lv_pmos}
-C {sg13g2_pr/sg13_lv_pmos.sym} 120 -1470 0 0 {name=M6 w=840.00n l=130.00n ng=1 m=1 model=sg13g2_pr/sg13_lv_pmos}
-C {sg13g2_pr/sg13_lv_pmos.sym} 260 -1470 0 0 {name=M7 w=840.00n l=130.00n ng=1 m=1 model=sg13g2_pr/sg13_lv_pmos}
-C {sg13g2_pr/sg13_lv_pmos.sym} 420 -1470 0 0 {name=M8 w=2.24u l=130.00n ng=2 m=1 model=sg13g2_pr/sg13_lv_pmos}
+C {sg13g2_pr/sg13_lv_nmos.sym} 260 -1320 0 0 {name=M1 w=640.00n l=130.00n ng=1 m=1 model=sg13_lv_nmos}
+C {sg13g2_pr/sg13_lv_nmos.sym} 260 -1220 0 0 {name=M2 w=640.00n l=130.00n ng=1 m=1 model=sg13_lv_nmos}
+C {sg13g2_pr/sg13_lv_nmos.sym} 260 -1120 0 0 {name=M3 w=640.00n l=130.00n ng=1 m=1 model=sg13_lv_nmos}
+C {sg13g2_pr/sg13_lv_nmos.sym} 420 -1120 0 0 {name=M4 w=1.48u l=130.00n ng=2 m=1 model=sg13_lv_nmos}
+C {sg13g2_pr/sg13_lv_pmos.sym} -30 -1470 0 0 {name=M5 w=840.00n l=130.00n ng=1 m=1 model=sg13_lv_pmos}
+C {sg13g2_pr/sg13_lv_pmos.sym} 120 -1470 0 0 {name=M6 w=840.00n l=130.00n ng=1 m=1 model=sg13_lv_pmos}
+C {sg13g2_pr/sg13_lv_pmos.sym} 260 -1470 0 0 {name=M7 w=840.00n l=130.00n ng=1 m=1 model=sg13_lv_pmos}
+C {sg13g2_pr/sg13_lv_pmos.sym} 420 -1470 0 0 {name=M8 w=2.24u l=130.00n ng=2 m=1 model=sg13_lv_pmos}
 C {devices/title-3.sym} -1070 -420 0 0 {name=l1 author="IHP PDK AUTHORS"}

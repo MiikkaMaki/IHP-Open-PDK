@@ -39,6 +39,6 @@ C {devices/opin.sym} -20 -30 0 0 {name=p1 lab=Y}
 C {devices/lab_pin.sym} -186 280 0 0 {name=p2 sig_type=std_logic lab=VSS}
 C {devices/ipin.sym} -110 -30 0 0 {name=p3 lab=A}
 C {devices/lab_pin.sym} -200 -340 0 0 {name=p4 sig_type=std_logic lab=VDD}
-C {sg13g2_pr/sg13_lv_nmos.sym} -70 200 0 0 {name=M1 w=11.84u l=130.00n ng=16 m=1 model=sg13g2_pr/sg13_lv_nmos}
-C {sg13g2_pr/sg13_lv_pmos.sym} -70 -270 0 0 {name=M2 w=17.92u l=130.00n ng=16 m=1 model=sg13g2_pr/sg13_lv_pmos}
+C {sg13g2_pr/sg13_lv_nmos.sym} -70 200 0 0 {name=M1 w=11.84u l=130.00n ng=16 m=1 model=sg13_lv_nmos}
+C {sg13g2_pr/sg13_lv_pmos.sym} -70 -270 0 0 {name=M2 w=17.92u l=130.00n ng=16 m=1 model=sg13_lv_pmos}
 C {devices/title-3.sym} -1340 860 0 0 {name=l1 author="IHP PDK AUTHORS"}

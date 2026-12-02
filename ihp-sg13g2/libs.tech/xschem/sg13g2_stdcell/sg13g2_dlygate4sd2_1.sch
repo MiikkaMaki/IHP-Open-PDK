@@ -84,12 +84,12 @@ C {devices/ipin.sym} -280 0 0 0 {name=p1 lab=A}
 C {devices/opin.sym} 370 0 0 0 {name=p2 lab=X}
 C {devices/lab_pin.sym} -360 -330 0 0 {name=p3 sig_type=std_logic lab=VDD}
 C {devices/lab_pin.sym} -360 330 0 0 {name=p4 sig_type=std_logic lab=VSS}
-C {sg13g2_pr/sg13_lv_nmos.sym} -200 250 0 0 {name=M1 w=420.00n l=130.00n ng=1 m=1 model=sg13g2_pr/sg13_lv_nmos}
-C {sg13g2_pr/sg13_lv_nmos.sym} -40 250 0 0 {name=M2 w=420.00n l=180.00n ng=1 m=1 model=sg13g2_pr/sg13_lv_nmos}
-C {sg13g2_pr/sg13_lv_nmos.sym} 120 250 0 0 {name=M3 w=420.00n l=180.00n ng=1 m=1 model=sg13g2_pr/sg13_lv_nmos}
-C {sg13g2_pr/sg13_lv_nmos.sym} 280 250 0 0 {name=M4 w=740.00n l=130.00n ng=1 m=1 model=sg13g2_pr/sg13_lv_nmos}
-C {sg13g2_pr/sg13_lv_pmos.sym} -200 -250 0 0 {name=M5 w=420.00n l=130.00n ng=1 m=1 model=sg13g2_pr/sg13_lv_pmos}
-C {sg13g2_pr/sg13_lv_pmos.sym} -40 -250 0 0 {name=M6 w=1.000u l=250.00n ng=1 m=1 model=sg13g2_pr/sg13_lv_pmos}
-C {sg13g2_pr/sg13_lv_pmos.sym} 120 -250 0 0 {name=M7 w=1.000u l=250.00n ng=1 m=1 model=sg13g2_pr/sg13_lv_pmos}
-C {sg13g2_pr/sg13_lv_pmos.sym} 280 -250 0 0 {name=M8 w=1.12u l=130.00n ng=1 m=1 model=sg13g2_pr/sg13_lv_pmos}
+C {sg13g2_pr/sg13_lv_nmos.sym} -200 250 0 0 {name=M1 w=420.00n l=130.00n ng=1 m=1 model=sg13_lv_nmos}
+C {sg13g2_pr/sg13_lv_nmos.sym} -40 250 0 0 {name=M2 w=420.00n l=180.00n ng=1 m=1 model=sg13_lv_nmos}
+C {sg13g2_pr/sg13_lv_nmos.sym} 120 250 0 0 {name=M3 w=420.00n l=180.00n ng=1 m=1 model=sg13_lv_nmos}
+C {sg13g2_pr/sg13_lv_nmos.sym} 280 250 0 0 {name=M4 w=740.00n l=130.00n ng=1 m=1 model=sg13_lv_nmos}
+C {sg13g2_pr/sg13_lv_pmos.sym} -200 -250 0 0 {name=M5 w=420.00n l=130.00n ng=1 m=1 model=sg13_lv_pmos}
+C {sg13g2_pr/sg13_lv_pmos.sym} -40 -250 0 0 {name=M6 w=1.000u l=250.00n ng=1 m=1 model=sg13_lv_pmos}
+C {sg13g2_pr/sg13_lv_pmos.sym} 120 -250 0 0 {name=M7 w=1.000u l=250.00n ng=1 m=1 model=sg13_lv_pmos}
+C {sg13g2_pr/sg13_lv_pmos.sym} 280 -250 0 0 {name=M8 w=1.12u l=130.00n ng=1 m=1 model=sg13_lv_pmos}
 C {devices/title-3.sym} -1250 880 0 0 {name=l1 author="IHP PDK AUTHORS"}

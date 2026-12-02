@@ -54,8 +54,8 @@ C {devices/ipin.sym} -90 -40 0 0 {name=p1 lab=A}
 C {devices/opin.sym} 310 -40 0 0 {name=p2 lab=X}
 C {devices/lab_pin.sym} -186 -380 0 0 {name=p3 sig_type=std_logic lab=VDD}
 C {devices/lab_pin.sym} -186 310 0 0 {name=p4 sig_type=std_logic lab=VSS}
-C {sg13g2_pr/sg13_lv_nmos.sym} -40 210 0 0 {name=M1 w=740.00n l=130.00n ng=1 m=1 model=sg13g2_pr/sg13_lv_nmos}
-C {sg13g2_pr/sg13_lv_nmos.sym} 240 210 0 0 {name=M2 w=2.96u l=130.00n ng=4 m=1 model=sg13g2_pr/sg13_lv_nmos}
-C {sg13g2_pr/sg13_lv_pmos.sym} -40 -280 0 0 {name=M3 w=1.68u l=130.00n ng=2 m=1 model=sg13g2_pr/sg13_lv_pmos}
-C {sg13g2_pr/sg13_lv_pmos.sym} 240 -280 0 0 {name=M4 w=4.48u l=130.00n ng=4 m=1 model=sg13g2_pr/sg13_lv_pmos}
+C {sg13g2_pr/sg13_lv_nmos.sym} -40 210 0 0 {name=M1 w=740.00n l=130.00n ng=1 m=1 model=sg13_lv_nmos}
+C {sg13g2_pr/sg13_lv_nmos.sym} 240 210 0 0 {name=M2 w=2.96u l=130.00n ng=4 m=1 model=sg13_lv_nmos}
+C {sg13g2_pr/sg13_lv_pmos.sym} -40 -280 0 0 {name=M3 w=1.68u l=130.00n ng=2 m=1 model=sg13_lv_pmos}
+C {sg13g2_pr/sg13_lv_pmos.sym} 240 -280 0 0 {name=M4 w=4.48u l=130.00n ng=4 m=1 model=sg13_lv_pmos}
 C {devices/title-3.sym} -1180 840 0 0 {name=l1 author="IHP PDK AUTHORS"}
